@@ -227,7 +227,8 @@ function connect() {
   setInterval(() => { if (!fresh) post({ t: "hello", at: Date.now() }).catch(() => {}); }, 20000); // (no answer yet: keep asking)
   setTimeout(() => { if (!fresh && !relayErr) { status("wait", "Waiting"); note(state ? "Showing the last saved switches – the widget hasn't answered yet (is the overlay open in OBS?)." : "No answer yet – is the overlay open in OBS, with the same channel name in its settings?", !state); } }, 8000);
 }
-connect();
+// 18 Dec: ntfy.sh stopped accepting messages from web pages, so this dock can't work any more - the new one is a StreamElements widget
+status("", "Moved"); paint(); note("This dock no longer works: ntfy.sh stopped accepting messages. Use the new Claude Control dock (a StreamElements overlay) instead.", true);
 </script>
 </body>
 </html>
