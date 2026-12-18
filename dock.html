@@ -169,7 +169,17 @@ $("subsSet").addEventListener("click", () => { if (subsIn.value !== "") sendSubs
 subsIn.addEventListener("keydown", (e) => { if (e.key === "Enter") $("subsSet").click(); });
 $("subsMinus").addEventListener("click", () => { if (subsNow != null) sendSubs((subsWant != null ? subsWant : subsNow) - 1); });
 $("subsPlus").addEventListener("click", () => { if (subsNow != null) sendSubs((subsWant != null ? subsWant : subsNow) + 1); });
-function post(obj) { return fetch(CONFIG.relay + encodeURIComponent(topic), { method: "POST", body: JSON.stringify(obj) }); }
+// 18 Dec: a refused message (e.g. ntfy.sh's limit on how many messages one connection can send a day) is shown, not hidden
+let relayErr = "";
+function post(obj) {
+  return fetch(CONFIG.relay + encodeURIComponent(topic), { method: "POST", body: JSON.stringify(obj) }).then((r) => {
+    if (r.ok) { relayErr = ""; return r; }
+    relayErr = r.status === 429 ? "ntfy.sh (the free relay the dock uses) is refusing messages from this internet connection for now – its daily limit. It resets by itself; the overlay itself keeps working."
+      : "ntfy.sh refused the message (error " + r.status + ").";
+    note(relayErr, true); status("wait", r.status === 429 ? "Relay limit" : "Relay error");
+    throw new Error("relay " + r.status);
+  });
+}
 
 function onState(m, live) {
   if (!m.s || typeof m.s !== "object") return;
@@ -214,7 +224,8 @@ function connect() {
   open();
   status("wait", "Connecting"); paint(); paintTop(null); paintSubs(null);
   setInterval(() => { if (fresh && Date.now() - heardAt > CONFIG.staleMs) { fresh = false; status("wait", "Waiting"); post({ t: "hello", at: Date.now() }).catch(() => {}); } }, 30000);
-  setTimeout(() => { if (!fresh) { status("wait", "Waiting"); note(state ? "Showing the last saved switches – the widget hasn't answered yet (is the overlay open in OBS?)." : "No answer yet – is the overlay open in OBS, with the same channel name in its settings?", !state); } }, 8000);
+  setInterval(() => { if (!fresh) post({ t: "hello", at: Date.now() }).catch(() => {}); }, 20000); // (no answer yet: keep asking)
+  setTimeout(() => { if (!fresh && !relayErr) { status("wait", "Waiting"); note(state ? "Showing the last saved switches – the widget hasn't answered yet (is the overlay open in OBS?)." : "No answer yet – is the overlay open in OBS, with the same channel name in its settings?", !state); } }, 8000);
 }
 connect();
 </script>
