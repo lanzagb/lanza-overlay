@@ -14,7 +14,7 @@
 #ciw.xmas-on .xm-layer{opacity:1;visibility:visible;transition:opacity .9s ease}
 .xm-cam{top:0;height:422px;overflow:hidden;z-index:21}
 .xm-chat{top:503px;height:60px;z-index:17}
-#ciw.xm-cam-off .xm-cam,#ciw.xm-chat-off .xm-chat,#ciw.chat-collapsed .xm-chat,#ciw:has(.twitch-chat-panel.chat-hidden) .xm-chat{opacity:0!important;visibility:hidden!important}
+#ciw.xm-chat-off .xm-chat,#ciw.chat-collapsed .xm-chat,#ciw:has(.twitch-chat-panel.chat-hidden) .xm-chat{opacity:0!important;visibility:hidden!important}
 .xm-string{position:absolute;inset:0}
 .xm-wire{position:absolute;left:0;top:0;overflow:visible}
 .xm-wire path{fill:none;stroke:#16241a;stroke-width:1.7;stroke-linecap:round}
@@ -29,6 +29,5 @@
 .xm-flakes i{position:absolute;top:-8px;display:block;border-radius:50%;background:#fff;box-shadow:0 0 3px rgba(255,255,255,.7);opacity:0;will-change:transform,opacity;animation:xmFall var(--dur,10s) linear var(--del,0s) infinite}
 @keyframes xmFall{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:var(--o,.8)}60%{opacity:calc(var(--o,.8) * .7)}100%{transform:translate3d(var(--dx,0px),var(--fall,160px),0);opacity:0}}
 #ciw:not(.xmas-on) .xm-flakes i,#ciw:not(.xmas-on) .xm-halo,#ciw:not(.xmas-on) .xm-glass{animation-play-state:paused}
-#ciw.xmas-on:not(.xm-cam-off) .hud-clock:not(.clock-bottom){translate:0 22px;transition:translate .9s ease}
 #ciw.xmas-on .hud-clock{--clock-date-colour:#4ade80!important;z-index:22}
 
