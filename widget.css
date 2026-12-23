@@ -5,3 +5,30 @@
 #ciw#ciw#ciw>:is(.gtn,.tpp,.prime-ad){z-index:22!important}#ciw#ciw#ciw.cb-cover>.prize-stack[data-corner^="chat"],#ciw#ciw#ciw.cb-cover[data-ptbox^="chat"]>.ptb-travel{opacity:0!important;transition:opacity .3s ease!important}#ciw .pa-slots .sl-reels{gap:8px}#ciw .pa-slots .sl-reel{width:104px}
 #ciw .prime-ad.pa-slots.pa-on .pa-beam{transition:transform .9s cubic-bezier(.2,.8,.2,1) .05s,opacity .6s ease .05s}
 #ciw .prime-ad.pa-slots.pa-on .pa-lens{transition:opacity .5s ease 0s;animation-delay:.9s}
+/* ===== CHRISTMAS THEME (23 Dec) – dock "Christmas theme" / Fields 35 · Christmas ===== */
+#ciw#ciw#ciw#ciw#ciw.xmas-on{--p:214,40,57!important;--pb:255,92,96!important;--pm:200,36,52!important;--pl:240,80,86!important;--px:255,142,132!important;--pp:250,104,104!important;--pd:168,22,38!important;--bg1:12,40,24!important;--bg2:5,14,9!important;--lc1:74,18,24!important;--lc2:46,11,15!important;--lc3:25,6,9!important;--lc4:9,3,4!important}
+#ciw#ciw#ciw#ciw.v2.xmas-on{--v2-corner-rest:rgb(var(--p))!important}
+#ciw#ciw#ciw#ciw.v2.v2-corners-fixed.xmas-on{--v2-corner:rgb(var(--p))!important}
+#ciw.xmas-on .normal-content{background:radial-gradient(ellipse 240px 70px at 50% 50%,rgba(34,140,70,.20),rgba(20,90,45,.07) 55%,transparent 78%)}
+.xm-layer{position:absolute;left:0;width:750px;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s linear .9s}
+#ciw.xmas-on .xm-layer{opacity:1;visibility:visible;transition:opacity .9s ease}
+.xm-cam{top:0;height:422px;overflow:hidden;z-index:21}
+.xm-chat{top:503px;height:60px;z-index:17}
+#ciw.xm-cam-off .xm-cam,#ciw.xm-chat-off .xm-chat,#ciw.chat-collapsed .xm-chat,#ciw:has(.twitch-chat-panel.chat-hidden) .xm-chat{opacity:0!important;visibility:hidden!important}
+.xm-string{position:absolute;inset:0}
+.xm-wire{position:absolute;left:0;top:0;overflow:visible}
+.xm-wire path{fill:none;stroke:#16241a;stroke-width:1.7;stroke-linecap:round}
+.xm-bulb{position:absolute;width:10px;height:18px;margin-left:-5px;transform-origin:50% 0}
+.xm-bulb i{position:absolute;display:block}
+.xm-cap{left:3px;top:0;width:4px;height:5px;border-radius:1px;background:linear-gradient(90deg,#2c3a2f,#56685a,#2c3a2f)}
+.xm-glass{left:1.5px;top:4px;width:7px;height:11px;border-radius:50% 50% 50% 50%/38% 38% 62% 62%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.85),var(--c) 42%,color-mix(in srgb,var(--c) 70%,#000) 100%);box-shadow:0 0 3px var(--c),0 0 7px color-mix(in srgb,var(--c) 70%,transparent);animation:xmGlass var(--tw,3s) ease-in-out var(--td,0s) infinite}
+.xm-halo{left:-7px;top:-1px;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 75%,transparent) 0,color-mix(in srgb,var(--c) 25%,transparent) 40%,transparent 70%);animation:xmHalo var(--tw,3s) ease-in-out var(--td,0s) infinite}
+@keyframes xmHalo{0%,100%{opacity:.3}50%{opacity:.95}}
+@keyframes xmGlass{0%,100%{opacity:.78}50%{opacity:1}}
+.xm-snowpile{position:absolute;left:-4px;top:0;width:758px;height:13px;background:radial-gradient(ellipse 13px 7px at 50% 0,#f4f8ff 92%,transparent 100%) 0 4px/26px 9px repeat-x,radial-gradient(ellipse 21px 6px at 50% 0,#e8f0fb 92%,transparent 100%) 9px 5px/47px 8px repeat-x,linear-gradient(#fff,#eef4ff) 0 0/100% 5px no-repeat;filter:drop-shadow(0 1px 1.5px rgba(10,20,40,.45))}
+.xm-flakes{position:absolute;inset:0}
+.xm-flakes i{position:absolute;top:-8px;display:block;border-radius:50%;background:#fff;box-shadow:0 0 3px rgba(255,255,255,.7);opacity:0;will-change:transform,opacity;animation:xmFall var(--dur,10s) linear var(--del,0s) infinite}
+@keyframes xmFall{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:var(--o,.8)}60%{opacity:calc(var(--o,.8) * .7)}100%{transform:translate3d(var(--dx,0px),var(--fall,160px),0);opacity:0}}
+#ciw:not(.xmas-on) .xm-flakes i,#ciw:not(.xmas-on) .xm-halo,#ciw:not(.xmas-on) .xm-glass{animation-play-state:paused}
+#ciw.xmas-on:not(.xm-cam-off) .hud-clock:not(.clock-bottom){translate:0 26px;transition:translate .9s ease}
+#ciw.xmas-on .hud-clock{--clock-date-colour:#ff6b6b!important;z-index:22}

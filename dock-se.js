@@ -67,6 +67,7 @@ button.play[disabled]{opacity:.4;cursor:default}
   <button class="sw" data-k="camborder" role="switch" aria-checked="true"><span class="nm">Camera border corners</span><span class="tg"></span></button>
   <button class="sw" data-k="chatcorners" role="switch" aria-checked="true"><span class="nm">Chat box corners</span><span class="tg"></span></button>
   <button class="sw" data-k="state2" role="switch" aria-checked="true"><span class="nm">State 2 (sub train)<small>Off = subs never switch the bar to State 2</small></span><span class="tg"></span></button>
+  <button class="sw" data-k="xmas" role="switch" aria-checked="false"><span class="nm">Christmas theme<small>lights, snow + festive colours</small></span><span class="tg"></span></button>
 </div>
 <div class="grp">
   <h2>Today's subs \xB7 session count</h2>
