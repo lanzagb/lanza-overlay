@@ -31,3 +31,4 @@
 #ciw:not(.xmas-on) .xm-flakes i,#ciw:not(.xmas-on) .xm-halo,#ciw:not(.xmas-on) .xm-glass{animation-play-state:paused}
 #ciw.xmas-on .hud-clock{--clock-date-colour:#4ade80!important;z-index:22}
 
+#ciw#ciw#ciw.bar-only[data-bar-kind=streak] .tts-tint{background:linear-gradient(90deg,rgba(var(--tts-rgb),.24),rgba(var(--tts-rgb),.07) 55%,rgba(var(--tts-rgb),0))}
