@@ -32,3 +32,9 @@
 #ciw.xmas-on .hud-clock{--clock-date-colour:#4ade80!important;z-index:22}
 
 #ciw#ciw#ciw.bar-only[data-bar-kind=streak] .tts-tint{background:linear-gradient(90deg,rgba(var(--tts-rgb),.24),rgba(var(--tts-rgb),.07) 55%,rgba(var(--tts-rgb),0))}
+/* State 2 (25 Dec): with the "Charge" logo animation the glow behind the logo stays on at full strength (no pulse), and
+   the bar's particles only sweep from the left edge into the centre of the logo (same speed) – as if the glow on the
+   left is emitting them and they charge the logo. */
+#ciw#ciw#ciw#ciw#ciw#ciw.v2.v2a-s2beat[data-v2-mode=state2][data-tn-anim=charge] :is(#centerLogoSection .center-logo-core,.v2-s2glow){animation:none!important;filter:drop-shadow(0 0 10px var(--tn-c))!important}
+#ciw#ciw.v2.train-content:not(.hype-running) .train-particles .particle{animation-name:particleCharge;animation-duration:3s}
+@keyframes particleCharge{0%{transform:translate(0);opacity:0}12%{opacity:.85}70%{opacity:.75}to{transform:translate(385px);opacity:0}}
