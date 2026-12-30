@@ -25,3 +25,19 @@
 #ciw .prize-stack.pt-box.pt-compact.pt-dense .pt-main,#ciw .prize-stack.pt-box.pt-compact.pt-dense .pt-main *{font-size:24px!important;line-height:25px!important}
 #ciw .prize-stack.pt-box.pt-compact.pt-dense .pt-row{margin-bottom:0!important}
 #ciw#ciw#ciw#ciw#ciw#ciw#ciw.v2.s2-noedge[data-v2-mode=state2] #centerLogoSection .center-logo-core{filter:none!important}
+/* 30 Dec · 21.11 Silence on the camera: #101010 tint + a clean stack in the lower middle (transform/opacity only) */
+#ciw .sil-fx{position:absolute;left:0;top:0;width:750px;height:422px;z-index:19;pointer-events:none;overflow:hidden;opacity:0;visibility:hidden;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;color:#fff}
+#ciw .sil-fx.sil-on{opacity:1;visibility:visible;transition:opacity .6s ease}
+#ciw .sil-fx.sil-off{opacity:0;visibility:hidden;transition:opacity .8s ease,visibility 0s linear .8s}
+#ciw .sil-tint{position:absolute;inset:0;background:#101010;opacity:var(--sil-tint,.45)}
+#ciw .sil-stack{position:absolute;left:0;right:0;bottom:44px;display:flex;flex-direction:column;align-items:center;text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+#ciw .sil-mic{width:46px;height:46px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+#ciw .sil-slash{stroke:#ff5b6b;stroke-width:2.2;stroke-dasharray:25;stroke-dashoffset:25}
+#ciw .sil-t1{margin-top:8px;font-family:"Teko",sans-serif;font-weight:400;font-size:30px;line-height:30px;letter-spacing:.2px;text-transform:uppercase;color:#ecebf1}
+#ciw .sil-t2{margin-top:2px;font-family:"Teko",sans-serif;font-weight:500;font-size:18px;line-height:18px;letter-spacing:.65px;text-transform:uppercase;color:rgba(236,235,241,.78)}
+#ciw .sil-pill{margin-top:10px;padding:4px 14px 1px;border-radius:999px;background:rgba(255,255,255,.14);font-family:"Teko",sans-serif;font-weight:500;font-size:20px;line-height:20px;letter-spacing:.6px;font-variant-numeric:tabular-nums}
+#ciw .sil-fx.sil-on .sil-mic,#ciw .sil-fx.sil-on .sil-t1,#ciw .sil-fx.sil-on .sil-t2,#ciw .sil-fx.sil-on .sil-pill{animation:silUp .7s cubic-bezier(.2,.7,.2,1) both}
+#ciw .sil-fx.sil-on .sil-t1{animation-delay:.12s}#ciw .sil-fx.sil-on .sil-t2{animation-delay:.22s}#ciw .sil-fx.sil-on .sil-pill{animation-delay:.32s}
+#ciw .sil-fx.sil-on .sil-slash{animation:silSlash .45s ease .5s forwards}
+@keyframes silUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes silSlash{to{stroke-dashoffset:0}}
