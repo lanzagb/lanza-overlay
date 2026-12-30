@@ -43,5 +43,6 @@
 @keyframes silSlash{to{stroke-dashoffset:0}}
 #ciw .god-fx{position:absolute;left:0;top:0;width:750px;height:765px;z-index:55;pointer-events:none;opacity:0;transition:opacity .8s ease}#ciw .god-fx.on{opacity:1}
 #ciw#ciw#ciw#ciw#ciw.v2.god-mode:not(.alert-running){--v2-corner:#6edeff!important}#ciw.v2.god-mode:not(.alert-running) .camera-frame-inner,#ciw.v2.god-mode:not(.alert-running) .twitch-chat-panel:after{filter:drop-shadow(0 0 4px rgba(84,180,255,.8))}
-#ciw#ciw.v2.god-state.god-state .train-particles{display:none!important;visibility:hidden!important}
-#ciw#ciw.god-s1:not(.alert-running) .state-one-content{display:flex!important}#ciw#ciw.god-s1:not(.alert-running) .state-two-content{display:none!important}
+#ciw#ciw.v2.god-s1.god-s1 .train-particles{display:none!important;visibility:hidden!important}
+#ciw#ciw.god-s1:not(.alert-running) .state-one-content{display:flex!important}#ciw#ciw.god-s1:not(.alert-running) .state-two-content{display:none!important}#ciw.god-swap .left-information{animation:godLabelsIn .8s cubic-bezier(.2,.8,.2,1) both}@keyframes godLabelsIn{0%{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#ciw#ciw#ciw#ciw.v2.god-mode:not(.hype-running) .v2-strips{--sl:#6edeff;--sr:#6edeff}#ciw#ciw#ciw#ciw.v2.god-mode .prize-stack{--ptl-c:#6edeff!important}
